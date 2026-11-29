@@ -192,8 +192,7 @@ button { font: inherit; }
 
 .profile-art {
   width: 100%; height: 100%;
-  display: block; object-fit: cover; object-position: 50% 22%;
-  transform: scale(1.45);
+  display: block; object-fit: cover; object-position: center 15%;
 }
 
 .avatar-tag {
