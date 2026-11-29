@@ -399,6 +399,49 @@ section { padding: 76px 0; border-top: 2px dashed var(--line); }
 }
 .social-links { display: flex; flex-wrap: wrap; gap: 12px; }
 
+/* ---- SIDE CV DOCK ---- */
+.cv-side-dock {
+  position: fixed;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--cyan);
+  background: var(--panel);
+  box-shadow: 4px 4px 0 #004a40;
+}
+
+.cv-dock-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 12px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--cyan);
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.cv-dock-btn:hover {
+  background: var(--teal);
+  color: #ffffff;
+}
+
+.cv-dl {
+  border-top: 2px solid var(--line);
+  color: var(--coral);
+  font-size: 0.95rem;
+  padding: 8px 12px;
+}
+
+.cv-dl:hover {
+  background: var(--coral);
+  color: #030d12;
+}
+
 /* ---- FOOTER ---- */
 .footer {
   border-top: 3px solid var(--teal);
@@ -431,6 +474,8 @@ section { padding: 76px 0; border-top: 2px dashed var(--line); }
   .navlinks        { gap: 12px; font-size: 0.82rem; }
   .navlinks a:nth-child(2),
   .navlinks a:nth-child(4) { display: none; }
+  .cv-side-dock    { top: auto; bottom: 16px; right: 14px; transform: none; flex-direction: row; }
+  .cv-dl           { border-top: none; border-left: 2px solid var(--line); padding: 10px 12px; }
 }
 
 /* ---- REVEAL ---- */
