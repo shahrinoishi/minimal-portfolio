@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shahrin Rashid — Portfolio</title>
+  <meta name="description" content="Minimal portfolio of Shahrin Rashid — Developer & Designer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a href="#" class="logo">shahrin.</a>
+      <nav class="nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero fade-in">
+        <div class="status">
+          <span class="status-dot"></span>
+          <span>Available for projects</span>
+        </div>
+        <h1>Shahrin Rashid</h1>
+        <p class="subtitle">
+          Software developer crafting fast, minimal, and thoughtful web experiences.
+          Focused on clean interfaces, performance, and simplicity.
+        </p>
+        <div class="hero-links">
+          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="link-pill">
+            GitHub ↗
+          </a>
+          <a href="#contact" class="link-pill link-primary">
+            Get in touch
+          </a>
+        </div>
+      </section>
+
+      <section id="work" class="section fade-in">
+        <h2 class="section-title">Selected Work</h2>
+        <div class="project-list">
+          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="project-item">
+            <div class="project-info">
+              <h3>Minimal Notes</h3>
+              <p>A distraction-free markdown note-taking web app with local persistence.</p>
+            </div>
+            <div class="project-meta">
+              <span class="tag">HTML / JS</span>
+              <span class="arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="project-item">
+            <div class="project-info">
+              <h3>TaskFlow CLI</h3>
+              <p>Lightweight command-line productivity tracker built for daily focus.</p>
+            </div>
+            <div class="project-meta">
+              <span class="tag">Node.js</span>
+              <span class="arrow">↗</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="project-item">
+            <div class="project-info">
+              <h3>Weatherly</h3>
+              <p>Clean, instant weather dashboard with minimal typography and zero clutter.</p>
+            </div>
+            <div class="project-meta">
+              <span class="tag">API / CSS</span>
+              <span class="arrow">↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section id="about" class="section fade-in">
+        <h2 class="section-title">About</h2>
+        <p class="about-text">
+          I enjoy building software that feels effortless to use. I care deeply about
+          fast load times, readable code, and stripped-back design without unnecessary bloat.
+        </p>
+        <div class="skills-grid">
+          <span class="skill">HTML &amp; CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">TypeScript</span>
+          <span class="skill">React / Next.js</span>
+          <span class="skill">Git &amp; GitHub</span>
+          <span class="skill">UI Design</span>
+        </div>
+      </section>
+
+      <section id="contact" class="section fade-in">
+        <h2 class="section-title">Contact</h2>
+        <p class="about-text">
+          Have a project in mind or just want to say hello? Feel free to reach out.
+        </p>
+        <div class="contact-actions">
+          <button id="copy-email" class="copy-btn" data-email="shahrin15-13747@diu.edu.bd">
+            <span id="copy-label">shahrin15-13747@diu.edu.bd</span>
+            <span class="copy-hint" id="copy-hint">Copy</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Shahrin Rashid</span>
+      <div class="footer-links">
+        <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:shahrin15-13747@diu.edu.bd">Email</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
