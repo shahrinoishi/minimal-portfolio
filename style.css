@@ -400,6 +400,16 @@ a {
   background-color: var(--green-soft);
 }
 
+.tag-link {
+  color: var(--text);
+  background-color: var(--accent-soft);
+  transition: opacity 0.15s ease;
+}
+
+.tag-link:hover {
+  opacity: 0.8;
+}
+
 .bullet-list {
   padding-left: 1.15rem;
   color: var(--text-muted);
