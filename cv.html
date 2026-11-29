@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shahrin Rashid Oishi — CV</title>
+<style>
+  @page { size: A4; margin: 14mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1a1a1f;
+    background: #f4f4f6;
+    line-height: 1.45;
+    font-size: 13px;
+  }
+  .toolbar {
+    max-width: 820px;
+    margin: 16px auto 0;
+    padding: 10px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #071a22;
+    color: #e8fffe;
+    border-radius: 8px;
+  }
+  .toolbar a, .toolbar button {
+    color: #030d12;
+    background: #00e5c3;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .toolbar .back { background: transparent; color: #7ec8c0; border: 1px solid #1e6b62; }
+  .page {
+    max-width: 820px;
+    margin: 14px auto 28px;
+    background: #ffffff;
+    padding: 32px 36px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+  .cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 2px solid #111;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+  }
+  .cv-header h1 {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .contact-line {
+    font-size: 12px;
+    color: #333;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+  .cv-photo {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 15%;
+    border: 1px solid #ccc;
+    flex-shrink: 0;
+  }
+  .cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    border-bottom: 1.5px solid #222;
+    padding-bottom: 3px;
+    margin: 14px 0 8px;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { font-size: 13px; font-weight: 700; margin-top: 6px; }
+  .meta { font-size: 12px; color: #555; margin-bottom: 4px; }
+  p { margin-bottom: 6px; color: #222; }
+  ul { padding-left: 16px; margin-bottom: 8px; }
+  li { margin-bottom: 3px; color: #222; }
+  .ref { margin-bottom: 8px; font-size: 12px; }
+  @media print {
+    body { background: #fff; }
+    .toolbar { display: none; }
+    .page { margin: 0; padding: 0; box-shadow: none; max-width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .cols { grid-template-columns: 1fr; }
+    .page { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="back">← Back to Portfolio</a>
+    <div style="display:flex;gap:8px;">
+      <button onclick="window.print()">Download / Save as PDF ↓</button>
+    </div>
+  </div>
+
+  <div class="page">
+    <div class="cv-header">
+      <div>
+        <h1>Shahrin Rashid Oishi</h1>
+        <div class="contact-line">
+          <span>✉ shahrinrashidoishi@gmail.com</span>
+          <span>📞 01707657834</span>
+          <span>📍 Savar, Dhaka 1340, Bangladesh</span>
+          <span>in linkedin.com/in/shahrin-rashid-oishi-814a16264</span>
+          <span>⌘ github.com/shahrinoishi</span>
+        </div>
+      </div>
+      <img src="assets/profile.jpg" alt="Shahrin Rashid Oishi" class="cv-photo" />
+    </div>
+
+    <div class="cols">
+      <div>
+        <h2>Profile</h2>
+        <p>
+          Organized and detail-oriented Computer Science &amp; Engineering graduate with real-world experience in IT operations,
+          database management, administrative support, and teamwork. Proven ability to create and maintain highly accurate
+          records and manage day-to-day workflow at Quantigo AI. Looking for an opportunity to provide a reliable technical
+          base and strong communication skills to a group or company.
+        </p>
+
+        <h2>Professional Experience</h2>
+        <h3>Operations &amp; Data Associate (Data Annotator), Quantigo AI</h3>
+        <div class="meta">01/2025 – Present | Dhaka, Bangladesh</div>
+        <ul>
+          <li>Manage daily digital workflows, structured data documentation, and quality assurance checks with high accuracy.</li>
+          <li>Collaborate closely with cross-functional teams and supervisors to meet strict operational deadlines and compliance guidelines.</li>
+          <li>Maintain organized records and reports using spreadsheets and cloud-based productivity tools.</li>
+        </ul>
+
+        <h2>Projects</h2>
+        <h3>IoT-Based Advanced Farm Monitoring System</h3>
+        <div class="meta">01/2024</div>
+        <ul>
+          <li>Designed and built an IoT-based smart agriculture prototype to monitor real-time crop health and environmental conditions.</li>
+          <li>Integrated soil moisture, temperature, and humidity sensors with a microcontroller (Arduino) to collect continuous field data.</li>
+          <li>Automated irrigation control logic based on real-time soil moisture thresholds to minimize water wastage and support data-driven crop yield optimization.</li>
+          <li>Developed a monitoring interface to display live sensor readings and alert users to abnormal field conditions.</li>
+        </ul>
+
+        <h2>Languages</h2>
+        <p>English · Bangla</p>
+      </div>
+
+      <div>
+        <h2>Education</h2>
+        <h3>BSc in Computer Science &amp; Engineering</h3>
+        <div class="meta">Daffodil International University | 2020 – 2024 | Dhaka<br />Result: CGPA 3.08 out of 4.00</div>
+
+        <h3>Higher Secondary Certificate (HSC)</h3>
+        <div class="meta">Govt. K.C. College | 2017 – 2019 | Jhenaidah<br />Result: GPA 4.33 out of 5.00</div>
+
+        <h3>Secondary School Certificate (SSC)</h3>
+        <div class="meta">Jhenaidah Govt. Girls' High School | 2016 – 2017 | Jhenaidah<br />Result: GPA 4.73 out of 5.00</div>
+
+        <h2>Courses</h2>
+        <h3>Software Development (Hire and Train Project)</h3>
+        <div class="meta">2023</div>
+        <ul>
+          <li>Participated in structured software development training, system design workflows, and hands-on technical problem-solving exercises.</li>
+          <li>Collaborated within a team environment to build, test, and document software modules following standard industry practices.</li>
+          <li>Strengthened practical skills in database management, application logic, debugging, and daily task coordination.</li>
+        </ul>
+
+        <h2>Skills</h2>
+        <p><strong>Office &amp; Administration:</strong> Record keeping, workflow coordination, report preparation, accurate digital documentation.</p>
+        <p><strong>Productivity &amp; Office Tools:</strong> MS Office Suite (Excel, Word, PowerPoint), Google Workspace (Docs, Sheets, Drive), spreadsheet data management.</p>
+        <p><strong>IT &amp; Technical Support:</strong> System troubleshooting, software maintenance, Windows OS, Arduino / IoT.</p>
+        <p><strong>Creative &amp; AI:</strong> AI Video Generation, AI Web Design &amp; Building, Pencil Sketching.</p>
+
+        <h2>References</h2>
+        <div class="ref">
+          <strong>Ms. Nazmun Nessa Moon</strong><br />
+          Associate Professor, Dept. of CSE, Daffodil International University<br />
+          moon@daffodilvarsity.edu.bd · 01798145670
+        </div>
+        <div class="ref">
+          <strong>Mr. Md. Sazzadur Ahamed</strong><br />
+          Assistant Professor, Dept. of CSE, Daffodil International University<br />
+          sazzad.cse@diu.edu.bd · 01625983595
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    if (new URLSearchParams(window.location.search).get("print") === "1") {
+      window.addEventListener("load", () => setTimeout(() => window.print(), 250));
+    }
+  </script>
+</body>
+</html>
