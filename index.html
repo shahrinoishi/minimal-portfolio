@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shahrin Rashid — Portfolio</title>
-  <meta name="description" content="Minimal portfolio of Shahrin Rashid — Developer & Designer." />
+  <title>Shahrin Rashid Oishi — Portfolio</title>
+  <meta name="description" content="Portfolio of Shahrin Rashid Oishi — Computer Science & Engineering graduate, Operations & Data Associate at Quantigo AI." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -13,10 +13,11 @@
 <body>
   <div class="container">
     <header class="header">
-      <a href="#" class="logo">shahrin.</a>
+      <a href="#" class="logo">oishi.</a>
       <nav class="nav">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme" title="Toggle dark/light mode">
           <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -39,98 +40,167 @@
 
     <main>
       <section class="hero fade-in">
-        <div class="status">
-          <span class="status-dot"></span>
-          <span>Available for projects</span>
+        <div class="hero-top">
+          <img src="assets/profile.jpg" alt="Shahrin Rashid Oishi" class="avatar" />
+          <div class="hero-intro">
+            <div class="status">
+              <span class="status-dot"></span>
+              <span>Savar, Dhaka 1340, Bangladesh</span>
+            </div>
+            <h1>Shahrin Rashid Oishi</h1>
+            <p class="role">Operations &amp; Data Associate · CSE Graduate</p>
+          </div>
         </div>
-        <h1>Shahrin Rashid</h1>
+
         <p class="subtitle">
-          Software developer crafting fast, minimal, and thoughtful web experiences.
-          Focused on clean interfaces, performance, and simplicity.
+          Organized and detail-oriented Computer Science &amp; Engineering graduate with
+          real-world experience in IT operations, database management, structured data
+          documentation, and cross-functional teamwork at Quantigo AI.
         </p>
+
         <div class="hero-links">
           <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="link-pill">
             GitHub ↗
           </a>
-          <a href="#contact" class="link-pill link-primary">
-            Get in touch
+          <a href="mailto:shahrinrashidoishi@gmail.com" class="link-pill link-primary">
+            Email Me
           </a>
         </div>
       </section>
 
-      <section id="work" class="section fade-in">
-        <h2 class="section-title">Selected Work</h2>
+      <section id="experience" class="section fade-in">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3>Operations &amp; Data Associate (Data Annotator)</h3>
+                <p class="org">Quantigo AI · Dhaka, Bangladesh</p>
+              </div>
+              <span class="tag">01/2025 – Present</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Manage daily digital workflows, structured data documentation, and quality assurance checks with high accuracy.</li>
+              <li>Collaborate closely with cross-functional teams and supervisors to meet strict operational deadlines and compliance guidelines.</li>
+              <li>Maintain organized records and reports using spreadsheets and cloud-based productivity tools.</li>
+            </ul>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-header">
+              <div>
+                <h3>Software Development (Hire &amp; Train Project)</h3>
+                <p class="org">Structured Technical Training</p>
+              </div>
+              <span class="tag">2023</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Participated in structured software development training, system design workflows, and hands-on technical problem-solving.</li>
+              <li>Collaborated in a team environment to build, test, and document software modules following industry practices.</li>
+              <li>Strengthened practical skills in database management, application logic, debugging, and daily task coordination.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section fade-in">
+        <h2 class="section-title">Projects</h2>
         <div class="project-list">
-          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="project-item">
-            <div class="project-info">
-              <h3>Minimal Notes</h3>
-              <p>A distraction-free markdown note-taking web app with local persistence.</p>
+          <div class="project-card">
+            <div class="timeline-header">
+              <h3>IoT-Based Advanced Farm Monitoring System</h3>
+              <span class="tag">01/2024 · Arduino / IoT</span>
             </div>
-            <div class="project-meta">
-              <span class="tag">HTML / JS</span>
-              <span class="arrow">↗</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="project-item">
-            <div class="project-info">
-              <h3>TaskFlow CLI</h3>
-              <p>Lightweight command-line productivity tracker built for daily focus.</p>
-            </div>
-            <div class="project-meta">
-              <span class="tag">Node.js</span>
-              <span class="arrow">↗</span>
-            </div>
-          </a>
-
-          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="project-item">
-            <div class="project-info">
-              <h3>Weatherly</h3>
-              <p>Clean, instant weather dashboard with minimal typography and zero clutter.</p>
-            </div>
-            <div class="project-meta">
-              <span class="tag">API / CSS</span>
-              <span class="arrow">↗</span>
-            </div>
-          </a>
+            <ul class="bullet-list">
+              <li>Designed and built an IoT-based smart agriculture prototype to monitor real-time crop health and environmental conditions.</li>
+              <li>Integrated soil moisture, temperature, and humidity sensors with an Arduino microcontroller to collect continuous field data.</li>
+              <li>Automated irrigation control logic based on real-time soil moisture thresholds to minimize water wastage.</li>
+              <li>Developed a monitoring interface to display live sensor readings and alert users to abnormal field conditions.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
-      <section id="about" class="section fade-in">
-        <h2 class="section-title">About</h2>
-        <p class="about-text">
-          I enjoy building software that feels effortless to use. I care deeply about
-          fast load times, readable code, and stripped-back design without unnecessary bloat.
-        </p>
+      <section id="education" class="section fade-in">
+        <h2 class="section-title">Education</h2>
+        <div class="edu-list">
+          <div class="edu-item">
+            <div>
+              <h3>BSc in Computer Science &amp; Engineering</h3>
+              <p class="org">Daffodil International University · Dhaka</p>
+            </div>
+            <div class="edu-meta">
+              <span class="tag">2020 – 2024</span>
+              <span class="result">CGPA 3.08 / 4.00</span>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="org">Govt. K.C. College · Jhenaidah</p>
+            </div>
+            <div class="edu-meta">
+              <span class="tag">2017 – 2019</span>
+              <span class="result">GPA 4.33 / 5.00</span>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="org">Jhenaidah Govt. Girls' High School · Jhenaidah</p>
+            </div>
+            <div class="edu-meta">
+              <span class="tag">2016 – 2017</span>
+              <span class="result">GPA 4.73 / 5.00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section fade-in">
+        <h2 class="section-title">Skills &amp; Languages</h2>
         <div class="skills-grid">
-          <span class="skill">HTML &amp; CSS</span>
-          <span class="skill">JavaScript</span>
-          <span class="skill">TypeScript</span>
-          <span class="skill">React / Next.js</span>
-          <span class="skill">Git &amp; GitHub</span>
-          <span class="skill">UI Design</span>
+          <span class="skill">Record Keeping</span>
+          <span class="skill">Workflow Coordination</span>
+          <span class="skill">Data Documentation</span>
+          <span class="skill">MS Office Suite</span>
+          <span class="skill">Google Workspace</span>
+          <span class="skill">Database Management</span>
+          <span class="skill">System Troubleshooting</span>
+          <span class="skill">Software Maintenance</span>
+          <span class="skill">Windows OS</span>
+          <span class="skill">Arduino / IoT</span>
+          <span class="skill">English</span>
+          <span class="skill">Bangla</span>
         </div>
       </section>
 
       <section id="contact" class="section fade-in">
         <h2 class="section-title">Contact</h2>
         <p class="about-text">
-          Have a project in mind or just want to say hello? Feel free to reach out.
+          Looking for an opportunity to contribute a reliable technical foundation and strong
+          communication skills. Feel free to reach out via email or phone.
         </p>
         <div class="contact-actions">
-          <button id="copy-email" class="copy-btn" data-email="shahrin15-13747@diu.edu.bd">
-            <span id="copy-label">shahrin15-13747@diu.edu.bd</span>
+          <button id="copy-email" class="copy-btn" data-email="shahrinrashidoishi@gmail.com">
+            <span>shahrinrashidoishi@gmail.com</span>
             <span class="copy-hint" id="copy-hint">Copy</span>
           </button>
+          <a href="tel:01707657834" class="copy-btn">
+            <span>01707657834</span>
+            <span class="copy-hint">Call</span>
+          </a>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <span>© <span id="year"></span> Shahrin Rashid</span>
+      <span>© <span id="year"></span> Shahrin Rashid Oishi</span>
       <div class="footer-links">
         <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:shahrin15-13747@diu.edu.bd">Email</a>
+        <a href="mailto:shahrinrashidoishi@gmail.com">Email</a>
       </div>
     </footer>
   </div>
