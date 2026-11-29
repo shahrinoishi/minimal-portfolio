@@ -196,37 +196,62 @@ button { font: inherit; }
 }
 
 .avatar-tag {
-  position: absolute; bottom: 5%; left: 50%; transform: translateX(-50%);
+  position: relative;
+  margin-top: -18px;
   white-space: nowrap;
-  padding: 7px 14px;
-  background: #030d12;
-  border: 2px solid var(--coral);
+  padding: 7px 16px;
+  background: var(--panel);
+  border: 2px solid var(--cyan);
+  border-radius: 999px;
   color: var(--cyan);
-  font: 700 0.72rem "IBM Plex Mono";
-  letter-spacing: 1px;
-  box-shadow: 4px 4px 0 #004a40;
-  z-index: 2;
+  font: 700 0.74rem "IBM Plex Mono";
+  letter-spacing: 1.2px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35), 3px 3px 0 #004a40;
+  z-index: 3;
 }
 
 .pixel-corner {
-  position: absolute; width: 22px; height: 22px;
+  position: absolute; width: 18px; height: 18px;
   background: var(--coral);
-  box-shadow: 0 0 18px var(--coral);
+  box-shadow: 0 0 14px var(--coral);
+  opacity: 0.85;
   clip-path: polygon(0 0,100% 0,100% 35%,65% 35%,65% 100%,0 100%);
 }
-.pc1 { top: 13%; right: 16%; }
-.pc2 { bottom: 17%; left: 13%; transform: rotate(180deg); background: var(--cyan); box-shadow: 0 0 18px var(--cyan); }
+.pc1 { top: 12%; right: 14%; }
+.pc2 { bottom: 16%; left: 12%; transform: rotate(180deg); background: var(--cyan); box-shadow: 0 0 14px var(--cyan); }
 
 .float {
   position: absolute;
-  padding: 8px 12px;
-  background: var(--panel);
-  border: 2px solid var(--coral);
-  font: 0.75rem "IBM Plex Mono"; color: var(--cyan);
-  box-shadow: 4px 4px 0 #004a40;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  background: var(--nav-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1.5px solid var(--cyan);
+  border-radius: 999px;
+  font: 600 0.76rem "IBM Plex Mono";
+  color: var(--text);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3), 3px 3px 0 #004a40;
+  z-index: 3;
 }
-.f1 { top: 7%; left: -2%; animation: floatY 4.5s ease-in-out infinite; }
-.f2 { bottom: 8%; right: -3%; animation: floatY 5.2s ease-in-out infinite reverse; }
+
+.badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 8px var(--cyan);
+}
+
+.badge-coral {
+  background: var(--coral);
+  box-shadow: 0 0 8px var(--coral);
+}
+
+.f1 { top: 9%; left: -2%; animation: floatY 4.5s ease-in-out infinite; }
+.f2 { bottom: 18%; right: -4%; border-color: var(--coral); animation: floatY 5.2s ease-in-out infinite reverse; }
 
 .spark {
   position: absolute; color: var(--coral);
