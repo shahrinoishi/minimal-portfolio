@@ -1,350 +1,310 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shahrin Rashid Oishi — Portfolio</title>
-  <meta name="description" content="Portfolio of Shahrin Rashid Oishi — Computer Science & Engineering graduate, Operations & Data Associate at Quantigo AI." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111113'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-size='16' font-weight='600'%3Eo.%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#030d12">
+<meta name="description" content="Shahrin Rashid Oishi — CSE Graduate, Operations & Data Associate, AI Video Creator & Digital Artist.">
+<title>Shahrin Rashid Oishi | Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a2e38'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%2300e5c3' font-family='monospace' font-size='15' font-weight='700'%3Eo.%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true"></div>
 
-  <header class="header-wrap">
-    <div class="header">
-      <a href="#" class="logo">oishi<span class="logo-dot">.</span></a>
-      <nav class="nav">
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme" title="Toggle dark/light mode">
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-          </svg>
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-      </nav>
-    </div>
-  </header>
-
-  <div class="container">
-    <main>
-      <section class="hero reveal">
-        <div class="hero-top">
-          <div class="avatar-ring">
-            <img src="assets/profile.jpg" alt="Shahrin Rashid Oishi" class="avatar" />
-          </div>
-          <div class="hero-intro">
-            <div class="status">
-              <span class="status-dot"></span>
-              <span>Available for opportunities</span>
-            </div>
-            <h1>Shahrin Rashid Oishi</h1>
-            <p class="role">Operations &amp; Data Associate · BSc in CSE</p>
-          </div>
-        </div>
-
-        <p class="subtitle">
-          Organized and detail-oriented Computer Science &amp; Engineering graduate with
-          real-world experience in IT operations, database management, and structured data
-          workflows at <strong>Quantigo AI</strong>. Beyond operations, I create
-          <strong>AI-generated videos</strong>, design and build modern websites with AI,
-          and express creativity through <strong>pencil sketching</strong>.
-        </p>
-
-        <div class="hero-links">
-          <a href="mailto:shahrinrashidoishi@gmail.com" class="link-pill link-primary">
-            Get in Touch
-          </a>
-          <a href="https://www.linkedin.com/in/shahrin-rashid-oishi-814a16264" target="_blank" rel="noopener noreferrer" class="link-pill">
-            LinkedIn ↗
-          </a>
-          <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="link-pill">
-            GitHub ↗
-          </a>
-          <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener noreferrer" class="link-pill">
-            Facebook ↗
-          </a>
-          <button id="hero-copy-email" class="link-pill link-btn" data-email="shahrinrashidoishi@gmail.com">
-            <span id="hero-copy-text">Copy Email</span>
-          </button>
-        </div>
-
-        <div class="highlights">
-          <div class="highlight-card">
-            <span class="highlight-label">Current Role</span>
-            <span class="highlight-value">Quantigo AI</span>
-          </div>
-          <div class="highlight-card">
-            <span class="highlight-label">Degree</span>
-            <span class="highlight-value">BSc in CSE · DIU</span>
-          </div>
-          <div class="highlight-card">
-            <span class="highlight-label">Location</span>
-            <span class="highlight-value">Savar, Dhaka</span>
-          </div>
-        </div>
-      </section>
-
-      <section id="experience" class="section reveal">
-        <div class="section-head">
-          <h2 class="section-title">Experience</h2>
-          <span class="section-line"></span>
-        </div>
-        <div class="timeline-list">
-          <article class="card">
-            <div class="card-header">
-              <div>
-                <h3>Operations &amp; Data Associate (Data Annotator)</h3>
-                <p class="org">Quantigo AI · Dhaka, Bangladesh</p>
-              </div>
-              <span class="tag tag-active">01/2025 – Present</span>
-            </div>
-            <ul class="bullet-list">
-              <li>Manage daily digital workflows, structured data documentation, and quality assurance checks with high accuracy.</li>
-              <li>Collaborate closely with cross-functional teams and supervisors to meet strict operational deadlines and compliance guidelines.</li>
-              <li>Maintain organized records and reports using spreadsheets and cloud-based productivity tools.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <div class="card-header">
-              <div>
-                <h3>Software Development (Hire &amp; Train Project)</h3>
-                <p class="org">Structured Technical Training</p>
-              </div>
-              <span class="tag">2023</span>
-            </div>
-            <ul class="bullet-list">
-              <li>Participated in structured software development training, system design workflows, and hands-on technical problem-solving.</li>
-              <li>Collaborated in a team environment to build, test, and document software modules following industry practices.</li>
-              <li>Strengthened practical skills in database management, application logic, debugging, and daily task coordination.</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects" class="section reveal">
-        <div class="section-head">
-          <h2 class="section-title">Projects &amp; Creative Work</h2>
-          <span class="section-line"></span>
-        </div>
-        <div class="project-list">
-          <article class="card project-featured">
-            <div class="card-header">
-              <div>
-                <h3>AI Video Generation &amp; Web Design</h3>
-                <p class="org">Creative AI Production · Digital Media</p>
-              </div>
-              <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener noreferrer" class="tag tag-link">Watch on Facebook ↗</a>
-            </div>
-            <ul class="bullet-list">
-              <li>Produce engaging, high-quality AI-generated videos—from concept and prompting to visual storytelling.</li>
-              <li>Design and build clean, responsive websites leveraging modern AI-assisted development workflows.</li>
-              <li>Showcase original AI video creations and visual experiments on my Facebook page.</li>
-            </ul>
-            <div class="tech-pills">
-              <span class="tech-pill">AI Video Generation</span>
-              <span class="tech-pill">Web Design &amp; Build</span>
-              <span class="tech-pill">Prompt Engineering</span>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-header">
-              <div>
-                <h3>Pencil Sketching &amp; Fine Art</h3>
-                <p class="org">Traditional Hand-Drawn Artwork</p>
-              </div>
-              <span class="tag">Creative Art</span>
-            </div>
-            <ul class="bullet-list">
-              <li>Create detailed hand-drawn pencil sketches with strong attention to shading, proportion, and expression.</li>
-              <li>Blend traditional artistic observation with digital creativity and UI design sensibilities.</li>
-            </ul>
-            <div class="tech-pills">
-              <span class="tech-pill">Pencil Sketching</span>
-              <span class="tech-pill">Shading &amp; Portraits</span>
-              <span class="tech-pill">Visual Art</span>
-            </div>
-          </article>
-
-          <article class="card project-featured">
-            <div class="card-header">
-              <div>
-                <h3>IoT-Based Advanced Farm Monitoring System</h3>
-                <p class="org">Smart Agriculture &amp; Embedded Systems Prototype</p>
-              </div>
-              <span class="tag">01/2024</span>
-            </div>
-            <ul class="bullet-list">
-              <li>Designed and built an IoT-based smart agriculture prototype to monitor real-time crop health and environmental conditions.</li>
-              <li>Integrated soil moisture, temperature, and humidity sensors with an Arduino microcontroller to collect continuous field data.</li>
-              <li>Automated irrigation control logic based on real-time soil moisture thresholds to minimize water wastage and optimize yield.</li>
-              <li>Developed a monitoring interface to display live sensor readings and alert users to abnormal field conditions.</li>
-            </ul>
-            <div class="tech-pills">
-              <span class="tech-pill">Arduino</span>
-              <span class="tech-pill">IoT Sensors</span>
-              <span class="tech-pill">Automated Irrigation</span>
-              <span class="tech-pill">Live Monitoring</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="education" class="section reveal">
-        <div class="section-head">
-          <h2 class="section-title">Education</h2>
-          <span class="section-line"></span>
-        </div>
-        <div class="edu-list">
-          <div class="edu-item">
-            <div>
-              <h3>BSc in Computer Science &amp; Engineering</h3>
-              <p class="org">Daffodil International University · Dhaka</p>
-            </div>
-            <div class="edu-meta">
-              <span class="tag">2020 – 2024</span>
-              <span class="result">CGPA 3.08 / 4.00</span>
-            </div>
-          </div>
-
-          <div class="edu-item">
-            <div>
-              <h3>Higher Secondary Certificate (HSC)</h3>
-              <p class="org">Govt. K.C. College · Jhenaidah</p>
-            </div>
-            <div class="edu-meta">
-              <span class="tag">2017 – 2019</span>
-              <span class="result">GPA 4.33 / 5.00</span>
-            </div>
-          </div>
-
-          <div class="edu-item">
-            <div>
-              <h3>Secondary School Certificate (SSC)</h3>
-              <p class="org">Jhenaidah Govt. Girls' High School · Jhenaidah</p>
-            </div>
-            <div class="edu-meta">
-              <span class="tag">2016 – 2017</span>
-              <span class="result">GPA 4.73 / 5.00</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="section reveal">
-        <div class="section-head">
-          <h2 class="section-title">Skills &amp; Languages</h2>
-          <span class="section-line"></span>
-        </div>
-        <div class="skills-groups">
-          <div class="skill-group card">
-            <h4>AI &amp; Creative Skills</h4>
-            <div class="skills-grid">
-              <span class="skill">AI Video Generation</span>
-              <span class="skill">AI Web Design &amp; Build</span>
-              <span class="skill">Pencil Sketching</span>
-              <span class="skill">Prompt Engineering</span>
-            </div>
-          </div>
-
-          <div class="skill-group card">
-            <h4>Operations &amp; Productivity</h4>
-            <div class="skills-grid">
-              <span class="skill">Record Keeping</span>
-              <span class="skill">Workflow Coordination</span>
-              <span class="skill">Data Documentation</span>
-              <span class="skill">MS Office Suite</span>
-              <span class="skill">Google Workspace</span>
-            </div>
-          </div>
-
-          <div class="skill-group card">
-            <h4>Technical &amp; IT Support</h4>
-            <div class="skills-grid">
-              <span class="skill">Database Management</span>
-              <span class="skill">Arduino / IoT</span>
-              <span class="skill">System Troubleshooting</span>
-              <span class="skill">Software Maintenance</span>
-              <span class="skill">Windows OS</span>
-            </div>
-          </div>
-
-          <div class="skill-group card">
-            <h4>Collaboration &amp; Languages</h4>
-            <div class="skills-grid">
-              <span class="skill">Cross-Functional Teamwork</span>
-              <span class="skill">Quality Assurance</span>
-              <span class="skill">Problem Solving</span>
-              <span class="skill">English</span>
-              <span class="skill">Bangla</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section reveal">
-        <div class="section-head">
-          <h2 class="section-title">Contact</h2>
-          <span class="section-line"></span>
-        </div>
-        <div class="contact-box card">
-          <p class="about-text">
-            Looking for an opportunity to contribute a reliable technical foundation,
-            structured workflow discipline, and strong communication skills.
-          </p>
-          <div class="contact-actions">
-            <button id="copy-email" class="copy-btn" data-email="shahrinrashidoishi@gmail.com">
-              <span>shahrinrashidoishi@gmail.com</span>
-              <span class="copy-hint" id="copy-hint">Copy</span>
-            </button>
-            <a href="tel:01707657834" class="copy-btn">
-              <span>01707657834</span>
-              <span class="copy-hint">Call</span>
-            </a>
-            <a href="https://www.linkedin.com/in/shahrin-rashid-oishi-814a16264" target="_blank" rel="noopener noreferrer" class="copy-btn">
-              <span>LinkedIn</span>
-              <span class="copy-hint">↗</span>
-            </a>
-            <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener noreferrer" class="copy-btn">
-              <span>Facebook</span>
-              <span class="copy-hint">↗</span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <span>© <span id="year"></span> Shahrin Rashid Oishi</span>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/shahrin-rashid-oishi-814a16264" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="mailto:shahrinrashidoishi@gmail.com">Email</a>
-        <a href="#" id="back-to-top">Top ↑</a>
-      </div>
-    </footer>
+<!-- NAVBAR -->
+<div class="topbar">
+  <div class="wrap nav">
+    <a href="#" class="brand">oishi<span>.</span></a>
+    <nav class="navlinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+        <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </nav>
   </div>
+</div>
 
-  <script src="script.js"></script>
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <p class="eyebrow">// CSE Graduate · Operations & Data Associate</p>
+      <h1>Shahrin<br><em>Rashid</em><br>Oishi</h1>
+      <p class="lead">
+        Data-driven operations professional at <strong>Quantigo AI</strong>, 
+        creating AI-generated videos, building modern websites, 
+        and expressing ideas through <strong>pencil sketching</strong>.
+      </p>
+      <div class="actions">
+        <a href="#contact" class="btn primary">Get In Touch</a>
+        <a href="https://www.linkedin.com/in/shahrin-rashid-oishi-814a16264" target="_blank" rel="noopener" class="btn secondary">LinkedIn ↗</a>
+        <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener" class="btn secondary">GitHub ↗</a>
+        <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener" class="btn secondary">Facebook ↗</a>
+      </div>
+    </div>
+
+    <div class="hero-right pixel-scene">
+      <div class="pixel-corner pc1"></div>
+      <div class="pixel-corner pc2"></div>
+      <div class="float f1">CSE Graduate 🎓</div>
+      <div class="float f2">Quantigo AI 💼</div>
+      <span class="spark s1">✦</span>
+      <span class="spark s2">✦</span>
+      <div class="pixel-frame">
+        <img src="assets/profile.jpg" alt="Shahrin Rashid Oishi" class="profile-art"/>
+        <div class="avatar-tag">[ shahrin.oishi ]</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section-kicker">// 01. about</p>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="card">
+        <p>
+          I'm an organized and detail-oriented Computer Science & Engineering graduate 
+          with real-world experience in IT operations, database management, and structured 
+          data workflows at Quantigo AI. Beyond my professional role, I'm passionate about 
+          AI video generation, web design, and traditional pencil sketching — blending 
+          technology and creativity in everything I do.
+        </p>
+        <br>
+        <p>
+          Based in <strong>Savar, Dhaka</strong>, I bring a disciplined work ethic, 
+          cross-functional collaboration skills, and a creative mindset to every project.
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <strong>3.08</strong>
+          <span>CGPA out of 4.00<br>Daffodil Intl. Univ.</span>
+        </div>
+        <div class="stat">
+          <strong>2025</strong>
+          <span>Joined<br>Quantigo AI</span>
+        </div>
+        <div class="stat">
+          <strong>AI</strong>
+          <span>Video Generation<br>&amp; Web Design</span>
+        </div>
+        <div class="stat">
+          <strong>✏️</strong>
+          <span>Pencil Sketching<br>&amp; Fine Art</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <p class="section-kicker">// 02. experience</p>
+    <h2 class="section-title">Work Experience</h2>
+    <div class="exp-list">
+
+      <div class="exp-item">
+        <div class="exp-left">
+          <span class="exp-date">01/2025 — Present</span>
+          <span class="exp-line"></span>
+        </div>
+        <div class="card exp-card">
+          <div class="exp-header">
+            <h3>Operations &amp; Data Associate <span class="role-sep">//</span> Data Annotator</h3>
+            <span class="chip active-chip">Current</span>
+          </div>
+          <p class="exp-org">Quantigo AI · Dhaka, Bangladesh</p>
+          <ul class="exp-list-items">
+            <li>Manage daily digital workflows, structured data documentation, and quality assurance checks with high accuracy.</li>
+            <li>Collaborate with cross-functional teams to meet strict operational deadlines and compliance guidelines.</li>
+            <li>Maintain organized records and reports using spreadsheets and cloud-based productivity tools.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-left">
+          <span class="exp-date">2023</span>
+          <span class="exp-line"></span>
+        </div>
+        <div class="card exp-card">
+          <div class="exp-header">
+            <h3>Software Development <span class="role-sep">//</span> Hire &amp; Train Project</h3>
+          </div>
+          <p class="exp-org">Structured Technical Training</p>
+          <ul class="exp-list-items">
+            <li>Participated in structured software development training, system design workflows, and hands-on technical problem-solving.</li>
+            <li>Built, tested, and documented software modules following industry practices in a team environment.</li>
+            <li>Strengthened skills in database management, application logic, debugging, and task coordination.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-kicker">// 03. projects & creative work</p>
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+
+      <div class="project featured-project">
+        <p class="proj-kicker">AI & Digital</p>
+        <h3>AI Video Generation &amp; Web Design</h3>
+        <p>Creating high-quality AI-generated videos from concept to visual storytelling. Designing and building modern responsive websites using AI-assisted workflows.</p>
+        <div class="chips" style="margin-bottom:16px;">
+          <span class="chip">AI Video Gen</span>
+          <span class="chip">Web Design</span>
+          <span class="chip">Prompt Engineering</span>
+        </div>
+        <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener" class="btn primary proj-btn">Watch Videos on FB ↗</a>
+      </div>
+
+      <div class="project">
+        <p class="proj-kicker">Fine Art</p>
+        <h3>Pencil Sketching &amp; Fine Art</h3>
+        <p>Detailed hand-drawn pencil sketches with strong attention to shading, proportion, and expression — blending traditional art with digital creativity.</p>
+        <div class="chips">
+          <span class="chip">Pencil Sketching</span>
+          <span class="chip">Portraits</span>
+          <span class="chip">Shading</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <p class="proj-kicker">IoT · 2024</p>
+        <h3>IoT Farm Monitoring System</h3>
+        <p>Smart agriculture prototype integrating soil moisture, temperature, and humidity sensors with Arduino. Automated irrigation logic based on real-time data.</p>
+        <div class="chips">
+          <span class="chip">Arduino</span>
+          <span class="chip">IoT Sensors</span>
+          <span class="chip">Auto Irrigation</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <p class="section-kicker">// 04. education</p>
+    <h2 class="section-title">Education</h2>
+    <div class="edu-grid">
+      <div class="card edu-card">
+        <span class="edu-year">2020 – 2024</span>
+        <h3>BSc in Computer Science &amp; Engineering</h3>
+        <p class="edu-org">Daffodil International University · Dhaka</p>
+        <span class="gpa-badge">CGPA 3.08 / 4.00</span>
+      </div>
+      <div class="card edu-card">
+        <span class="edu-year">2017 – 2019</span>
+        <h3>Higher Secondary Certificate (HSC)</h3>
+        <p class="edu-org">Govt. K.C. College · Jhenaidah</p>
+        <span class="gpa-badge">GPA 4.33 / 5.00</span>
+      </div>
+      <div class="card edu-card">
+        <span class="edu-year">2016 – 2017</span>
+        <h3>Secondary School Certificate (SSC)</h3>
+        <p class="edu-org">Jhenaidah Govt. Girls' High School</p>
+        <span class="gpa-badge">GPA 4.73 / 5.00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <p class="section-kicker">// 05. skills</p>
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-col">
+      <div class="card skill-card">
+        <h4>AI &amp; Creative</h4>
+        <div class="chips">
+          <span class="chip accent-chip">AI Video Generation</span>
+          <span class="chip accent-chip">Web Design &amp; Build</span>
+          <span class="chip accent-chip">Prompt Engineering</span>
+          <span class="chip accent-chip">Pencil Sketching</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h4>Operations &amp; Productivity</h4>
+        <div class="chips">
+          <span class="chip">Record Keeping</span>
+          <span class="chip">Workflow Coordination</span>
+          <span class="chip">Data Documentation</span>
+          <span class="chip">MS Office Suite</span>
+          <span class="chip">Google Workspace</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h4>Technical &amp; IT</h4>
+        <div class="chips">
+          <span class="chip">Database Management</span>
+          <span class="chip">Arduino / IoT</span>
+          <span class="chip">System Troubleshooting</span>
+          <span class="chip">Software Maintenance</span>
+          <span class="chip">Windows OS</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h4>Languages</h4>
+        <div class="chips">
+          <span class="chip">Bangla — Native</span>
+          <span class="chip">English — Professional</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="section-kicker">// 06. contact</p>
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-wrap card">
+      <p class="lead" style="margin-bottom:28px;">
+        Looking for an opportunity to contribute reliable technical skills,
+        structured workflow discipline, and creative energy.
+        Let's connect!
+      </p>
+      <div class="contact-items">
+        <button id="copy-email" class="contact-btn" data-email="shahrinrashidoishi@gmail.com">
+          <span class="cb-icon">✉</span>
+          <span class="cb-text">shahrinrashidoishi@gmail.com</span>
+          <span class="cb-hint" id="copy-hint">Copy</span>
+        </button>
+        <a href="tel:01707657834" class="contact-btn">
+          <span class="cb-icon">📞</span>
+          <span class="cb-text">01707657834</span>
+          <span class="cb-hint">Call</span>
+        </a>
+      </div>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/shahrin-rashid-oishi-814a16264" target="_blank" rel="noopener" class="btn primary">LinkedIn ↗</a>
+        <a href="https://www.facebook.com/share/1JkUvezNRx/" target="_blank" rel="noopener" class="btn secondary">Facebook ↗</a>
+        <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener" class="btn secondary">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /wrap -->
+
+<footer class="footer">
+  <div class="wrap foot-inner">
+    <span class="brand">oishi<span>.</span></span>
+    <span>© <span id="year"></span> Shahrin Rashid Oishi · Savar, Dhaka</span>
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,69 +1,28 @@
 (() => {
-  // Set current year
-  const yearEl = document.getElementById("year");
-  if (yearEl) {
-    yearEl.textContent = new Date().getFullYear();
-  }
+  // Set year
+  const y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
 
-  // Theme initialization
+  // Theme
   const root = document.documentElement;
-  const savedTheme = localStorage.getItem("theme");
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  const saved = localStorage.getItem("theme");
+  const preferLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+  if (saved === "light" || (!saved && preferLight)) root.setAttribute("data-theme", "light");
 
-  if (savedTheme === "dark" || (!savedTheme && prefersDark)) {
-    root.setAttribute("data-theme", "dark");
-  }
+  document.getElementById("theme-toggle")?.addEventListener("click", () => {
+    const isLight = root.getAttribute("data-theme") === "light";
+    const next = isLight ? "dark" : "light";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("theme", next);
+  });
 
-  const themeToggle = document.getElementById("theme-toggle");
-  if (themeToggle) {
-    themeToggle.addEventListener("click", () => {
-      const isDark = root.getAttribute("data-theme") === "dark";
-      const nextTheme = isDark ? "light" : "dark";
-      root.setAttribute("data-theme", nextTheme);
-      localStorage.setItem("theme", nextTheme);
-    });
-  }
-
-  // Copy email helper
-  const setupCopy = (btnId, labelId, defaultLabel) => {
-    const btn = document.getElementById(btnId);
-    const label = document.getElementById(labelId);
-    if (!btn || !label) return;
-
-    btn.addEventListener("click", async () => {
-      const email = btn.getAttribute("data-email");
-      if (!email) return;
-      try {
-        await navigator.clipboard.writeText(email);
-        label.textContent = "Copied!";
-        setTimeout(() => {
-          label.textContent = defaultLabel;
-        }, 2000);
-      } catch {
-        window.location.href = `mailto:${email}`;
-      }
-    });
-  };
-
-  setupCopy("copy-email", "copy-hint", "Copy");
-  setupCopy("hero-copy-email", "hero-copy-text", "Copy Email");
-
-  // Scroll reveal
-  const revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08 }
-    );
-    revealEls.forEach((el) => observer.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add("is-visible"));
-  }
+  // Copy email
+  document.getElementById("copy-email")?.addEventListener("click", async (e) => {
+    const email = e.currentTarget.getAttribute("data-email");
+    const hint = document.getElementById("copy-hint");
+    try {
+      await navigator.clipboard.writeText(email);
+      if (hint) { hint.textContent = "Copied!"; setTimeout(() => hint.textContent = "Copy", 2000); }
+    } catch { window.location.href = `mailto:${email}`; }
+  });
 })();
