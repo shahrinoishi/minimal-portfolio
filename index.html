@@ -5,19 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shahrin Rashid Oishi — Portfolio</title>
   <meta name="description" content="Portfolio of Shahrin Rashid Oishi — Computer Science & Engineering graduate, Operations & Data Associate at Quantigo AI." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111113'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='monospace' font-size='16' font-weight='600'%3Eo.%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="container">
-    <header class="header">
-      <a href="#" class="logo">oishi.</a>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <header class="header-wrap">
+    <div class="header">
+      <a href="#" class="logo">oishi<span class="logo-dot">.</span></a>
       <nav class="nav">
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
         <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme" title="Toggle dark/light mode">
           <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -36,58 +40,83 @@
           </svg>
         </button>
       </nav>
-    </header>
+    </div>
+  </header>
 
+  <div class="container">
     <main>
-      <section class="hero fade-in">
+      <section class="hero reveal">
         <div class="hero-top">
-          <img src="assets/profile.jpg" alt="Shahrin Rashid Oishi" class="avatar" />
+          <div class="avatar-ring">
+            <img src="assets/profile.jpg" alt="Shahrin Rashid Oishi" class="avatar" />
+          </div>
           <div class="hero-intro">
             <div class="status">
               <span class="status-dot"></span>
-              <span>Savar, Dhaka 1340, Bangladesh</span>
+              <span>Available for opportunities</span>
             </div>
             <h1>Shahrin Rashid Oishi</h1>
-            <p class="role">Operations &amp; Data Associate · CSE Graduate</p>
+            <p class="role">Operations &amp; Data Associate · BSc in CSE</p>
           </div>
         </div>
 
         <p class="subtitle">
           Organized and detail-oriented Computer Science &amp; Engineering graduate with
           real-world experience in IT operations, database management, structured data
-          documentation, and cross-functional teamwork at Quantigo AI.
+          documentation, and cross-functional teamwork at <strong>Quantigo AI</strong>.
         </p>
 
         <div class="hero-links">
+          <a href="mailto:shahrinrashidoishi@gmail.com" class="link-pill link-primary">
+            Get in Touch
+          </a>
           <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer" class="link-pill">
             GitHub ↗
           </a>
-          <a href="mailto:shahrinrashidoishi@gmail.com" class="link-pill link-primary">
-            Email Me
-          </a>
+          <button id="hero-copy-email" class="link-pill link-btn" data-email="shahrinrashidoishi@gmail.com">
+            <span id="hero-copy-text">Copy Email</span>
+          </button>
+        </div>
+
+        <div class="highlights">
+          <div class="highlight-card">
+            <span class="highlight-label">Current Role</span>
+            <span class="highlight-value">Quantigo AI</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-label">Degree</span>
+            <span class="highlight-value">BSc in CSE · DIU</span>
+          </div>
+          <div class="highlight-card">
+            <span class="highlight-label">Location</span>
+            <span class="highlight-value">Savar, Dhaka</span>
+          </div>
         </div>
       </section>
 
-      <section id="experience" class="section fade-in">
-        <h2 class="section-title">Experience</h2>
+      <section id="experience" class="section reveal">
+        <div class="section-head">
+          <h2 class="section-title">Experience</h2>
+          <span class="section-line"></span>
+        </div>
         <div class="timeline-list">
-          <div class="timeline-item">
-            <div class="timeline-header">
+          <article class="card">
+            <div class="card-header">
               <div>
                 <h3>Operations &amp; Data Associate (Data Annotator)</h3>
                 <p class="org">Quantigo AI · Dhaka, Bangladesh</p>
               </div>
-              <span class="tag">01/2025 – Present</span>
+              <span class="tag tag-active">01/2025 – Present</span>
             </div>
             <ul class="bullet-list">
               <li>Manage daily digital workflows, structured data documentation, and quality assurance checks with high accuracy.</li>
               <li>Collaborate closely with cross-functional teams and supervisors to meet strict operational deadlines and compliance guidelines.</li>
               <li>Maintain organized records and reports using spreadsheets and cloud-based productivity tools.</li>
             </ul>
-          </div>
+          </article>
 
-          <div class="timeline-item">
-            <div class="timeline-header">
+          <article class="card">
+            <div class="card-header">
               <div>
                 <h3>Software Development (Hire &amp; Train Project)</h3>
                 <p class="org">Structured Technical Training</p>
@@ -99,30 +128,45 @@
               <li>Collaborated in a team environment to build, test, and document software modules following industry practices.</li>
               <li>Strengthened practical skills in database management, application logic, debugging, and daily task coordination.</li>
             </ul>
-          </div>
+          </article>
         </div>
       </section>
 
-      <section id="projects" class="section fade-in">
-        <h2 class="section-title">Projects</h2>
+      <section id="projects" class="section reveal">
+        <div class="section-head">
+          <h2 class="section-title">Featured Project</h2>
+          <span class="section-line"></span>
+        </div>
         <div class="project-list">
-          <div class="project-card">
-            <div class="timeline-header">
-              <h3>IoT-Based Advanced Farm Monitoring System</h3>
-              <span class="tag">01/2024 · Arduino / IoT</span>
+          <article class="card project-featured">
+            <div class="card-header">
+              <div>
+                <h3>IoT-Based Advanced Farm Monitoring System</h3>
+                <p class="org">Smart Agriculture &amp; Embedded Systems Prototype</p>
+              </div>
+              <span class="tag">01/2024</span>
             </div>
             <ul class="bullet-list">
               <li>Designed and built an IoT-based smart agriculture prototype to monitor real-time crop health and environmental conditions.</li>
               <li>Integrated soil moisture, temperature, and humidity sensors with an Arduino microcontroller to collect continuous field data.</li>
-              <li>Automated irrigation control logic based on real-time soil moisture thresholds to minimize water wastage.</li>
+              <li>Automated irrigation control logic based on real-time soil moisture thresholds to minimize water wastage and optimize yield.</li>
               <li>Developed a monitoring interface to display live sensor readings and alert users to abnormal field conditions.</li>
             </ul>
-          </div>
+            <div class="tech-pills">
+              <span class="tech-pill">Arduino</span>
+              <span class="tech-pill">IoT Sensors</span>
+              <span class="tech-pill">Automated Irrigation</span>
+              <span class="tech-pill">Live Monitoring</span>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section id="education" class="section fade-in">
-        <h2 class="section-title">Education</h2>
+      <section id="education" class="section reveal">
+        <div class="section-head">
+          <h2 class="section-title">Education</h2>
+          <span class="section-line"></span>
+        </div>
         <div class="edu-list">
           <div class="edu-item">
             <div>
@@ -159,39 +203,67 @@
         </div>
       </section>
 
-      <section id="skills" class="section fade-in">
-        <h2 class="section-title">Skills &amp; Languages</h2>
-        <div class="skills-grid">
-          <span class="skill">Record Keeping</span>
-          <span class="skill">Workflow Coordination</span>
-          <span class="skill">Data Documentation</span>
-          <span class="skill">MS Office Suite</span>
-          <span class="skill">Google Workspace</span>
-          <span class="skill">Database Management</span>
-          <span class="skill">System Troubleshooting</span>
-          <span class="skill">Software Maintenance</span>
-          <span class="skill">Windows OS</span>
-          <span class="skill">Arduino / IoT</span>
-          <span class="skill">English</span>
-          <span class="skill">Bangla</span>
+      <section id="skills" class="section reveal">
+        <div class="section-head">
+          <h2 class="section-title">Skills &amp; Languages</h2>
+          <span class="section-line"></span>
+        </div>
+        <div class="skills-groups">
+          <div class="skill-group card">
+            <h4>Operations &amp; Productivity</h4>
+            <div class="skills-grid">
+              <span class="skill">Record Keeping</span>
+              <span class="skill">Workflow Coordination</span>
+              <span class="skill">Data Documentation</span>
+              <span class="skill">MS Office Suite</span>
+              <span class="skill">Google Workspace</span>
+            </div>
+          </div>
+
+          <div class="skill-group card">
+            <h4>Technical &amp; IT Support</h4>
+            <div class="skills-grid">
+              <span class="skill">Database Management</span>
+              <span class="skill">Arduino / IoT</span>
+              <span class="skill">System Troubleshooting</span>
+              <span class="skill">Software Maintenance</span>
+              <span class="skill">Windows OS</span>
+            </div>
+          </div>
+
+          <div class="skill-group card">
+            <h4>Collaboration &amp; Languages</h4>
+            <div class="skills-grid">
+              <span class="skill">Cross-Functional Teamwork</span>
+              <span class="skill">Quality Assurance</span>
+              <span class="skill">Problem Solving</span>
+              <span class="skill">English</span>
+              <span class="skill">Bangla</span>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="contact" class="section fade-in">
-        <h2 class="section-title">Contact</h2>
-        <p class="about-text">
-          Looking for an opportunity to contribute a reliable technical foundation and strong
-          communication skills. Feel free to reach out via email or phone.
-        </p>
-        <div class="contact-actions">
-          <button id="copy-email" class="copy-btn" data-email="shahrinrashidoishi@gmail.com">
-            <span>shahrinrashidoishi@gmail.com</span>
-            <span class="copy-hint" id="copy-hint">Copy</span>
-          </button>
-          <a href="tel:01707657834" class="copy-btn">
-            <span>01707657834</span>
-            <span class="copy-hint">Call</span>
-          </a>
+      <section id="contact" class="section reveal">
+        <div class="section-head">
+          <h2 class="section-title">Contact</h2>
+          <span class="section-line"></span>
+        </div>
+        <div class="contact-box card">
+          <p class="about-text">
+            Looking for an opportunity to contribute a reliable technical foundation,
+            structured workflow discipline, and strong communication skills.
+          </p>
+          <div class="contact-actions">
+            <button id="copy-email" class="copy-btn" data-email="shahrinrashidoishi@gmail.com">
+              <span>shahrinrashidoishi@gmail.com</span>
+              <span class="copy-hint" id="copy-hint">Copy</span>
+            </button>
+            <a href="tel:01707657834" class="copy-btn">
+              <span>01707657834</span>
+              <span class="copy-hint">Call</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
@@ -201,6 +273,7 @@
       <div class="footer-links">
         <a href="https://github.com/shahrinoishi" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="mailto:shahrinrashidoishi@gmail.com">Email</a>
+        <a href="#" id="back-to-top">Top ↑</a>
       </div>
     </footer>
   </div>

@@ -24,22 +24,46 @@
     });
   }
 
-  // Copy email to clipboard
-  const copyBtn = document.getElementById("copy-email");
-  const copyHint = document.getElementById("copy-hint");
-  if (copyBtn && copyHint) {
-    copyBtn.addEventListener("click", async () => {
-      const email = copyBtn.getAttribute("data-email");
+  // Copy email helper
+  const setupCopy = (btnId, labelId, defaultLabel) => {
+    const btn = document.getElementById(btnId);
+    const label = document.getElementById(labelId);
+    if (!btn || !label) return;
+
+    btn.addEventListener("click", async () => {
+      const email = btn.getAttribute("data-email");
       if (!email) return;
       try {
         await navigator.clipboard.writeText(email);
-        copyHint.textContent = "Copied!";
+        label.textContent = "Copied!";
         setTimeout(() => {
-          copyHint.textContent = "Copy";
+          label.textContent = defaultLabel;
         }, 2000);
       } catch {
         window.location.href = `mailto:${email}`;
       }
     });
+  };
+
+  setupCopy("copy-email", "copy-hint", "Copy");
+  setupCopy("hero-copy-email", "hero-copy-text", "Copy Email");
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    revealEls.forEach((el) => observer.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
   }
 })();
